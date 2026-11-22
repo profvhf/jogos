@@ -1,0 +1,12 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Roboto", Arial;
+}
+
+items-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}

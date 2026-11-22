@@ -1,0 +1,19 @@
+.items-group {
+  display: flex;
+  flex: 1;
+  gap: 2rem;
+  border: 1px solid black;
+  padding: 1rem;
+}
+
+.img-group {
+  height: auto;
+}
+
+.img-group img {
+  width: 200px;
+}
+
+.text-group {
+  font-size: 1.2rem;
+}

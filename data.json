@@ -1,0 +1,62 @@
+[
+  {
+    "print": "./prints/plazasesamo.webp",
+    "nome": "Plaza Sésamo",
+    "nome_link": "plazasesamo.com/pt-br/jogos",
+    "link": "https://plazasesamo.com/pt-br/jogos/"
+  },
+  {
+    "print": "./prints/escolagames.webp",
+    "nome": "Escola Games",
+    "nome_link": "www.escolagames.com.br",
+    "link": "https://www.escolagames.com.br/"
+  },
+  {
+    "print": "./prints/blocklygames.webp",
+    "nome": "Blockly Games",
+    "nome_link": "blockly.games",
+    "link": "https://blockly.games/?lang=pt-br"
+  },
+  {
+    "print": "./prints/codeorg.webp",
+    "nome": "Hora do Código (Code.org)",
+    "nome_link": "studio.code.org/courses",
+    "link": "https://studio.code.org/courses"
+  },
+  {
+    "print": "./prints/coquinhos.webp",
+    "nome": "Coquinhos Jogos Educativos",
+    "nome_link": "www.coquinhos.com",
+    "link": "https://www.coquinhos.com/"
+  },
+  {
+    "print": "./prints/smartkids.webp",
+    "nome": "SmartKids",
+    "nome_link": "www.smartkids.com.br/jogos-educativos",
+    "link": "https://www.smartkids.com.br/jogos-educativos"
+  },
+  {
+    "print": "./prints/igames.webp",
+    "nome": "IGames Educativos",
+    "nome_link": "iguinho.com.br/jogos",
+    "link": "https://iguinho.com.br/jogos.html"
+  },
+  {
+    "print": "./prints/phet.webp",
+    "nome": "Simulações PhET",
+    "nome_link": "phet.colorado.edu/pt_BR",
+    "link": "https://phet.colorado.edu/pt_BR/"
+  },
+  {
+    "print": "./prints/gcompris.webp",
+    "nome": "GCompris (Versão Web / Info)",
+    "nome_link": "gcompris.net/index-pt_BR.html",
+    "link": "https://gcompris.net/index-pt_BR.html"
+  },
+  {
+    "print": "./prints/quickdraw.webp",
+    "nome": "Quick, Draw! (IA do Google)",
+    "nome_link": "quickdraw.withgoogle.com",
+    "link": "https://quickdraw.withgoogle.com/?locale=pt_BR"
+  }
+]
