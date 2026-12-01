@@ -19,7 +19,7 @@ async function organizeHtmlData() {
 
     doc.querySelector(".img-group img").src = item.print;
     doc.querySelector(".text-group h2").innerHTML = item.nome;
-    doc.querySelector(".items-link").href = item.link;
+    doc.querySelector(".items-group").href = item.link;
     doc.querySelector(".text-link").innerHTML = item.nome_link;
 
     return doc.body.innerHTML;
