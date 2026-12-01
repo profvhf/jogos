@@ -17,3 +17,8 @@
 .text-group {
   font-size: 1.2rem;
 }
+
+.text-link {
+  color: blue;
+  text-decoration: underline;
+}

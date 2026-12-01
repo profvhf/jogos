@@ -19,8 +19,8 @@ async function organizeHtmlData() {
 
     doc.querySelector(".img-group img").src = item.print;
     doc.querySelector(".text-group h2").innerHTML = item.nome;
-    doc.querySelector(".text-group a").href = item.link;
-    doc.querySelector(".text-group a").innerHTML = item.nome_link;
+    doc.querySelector(".items-link").href = item.link;
+    doc.querySelector(".text-link").innerHTML = item.nome_link;
 
     return doc.body.innerHTML;
   });
