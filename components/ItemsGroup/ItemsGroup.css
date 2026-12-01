@@ -1,24 +1,115 @@
+:host {
+  display: flex; /* Garante que o componente ocupe a altura toda da linha na grade */
+  --azul-principal: #1565C0;
+  --azul-escuro: #0D47A1;
+  --azul-claro: #E3F2FD;
+  --amarelo-destaque: #FFC107;
+  --branco: #FFFFFF;
+  --cinza-borda: #CBD5E1;
+}
+
 .items-group {
   display: flex;
   flex: 1;
-  gap: 2rem;
-  border: 1px solid black;
-  padding: 1rem;
+  align-items: center;
+  gap: 1.25rem;
+  background-color: var(--branco);
+  
+  /* Borda padrão + detalhe lateral amarelo */
+  border: 2px solid var(--cinza-borda);
+  border-left: 8px solid var(--amarelo-destaque);
+  border-radius: 16px;
+  padding: 1.1rem;
+  
+  box-shadow: 0 4px 6px rgba(15, 23, 42, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
+/* Efeito ao passar o mouse */
+.items-group:hover {
+  transform: translateY(-4px);
+  border-color: var(--azul-principal);
+  border-left-color: var(--amarelo-destaque);
+  box-shadow: 0 10px 20px rgba(21, 101, 192, 0.14);
+}
+
+/* Moldura azul clara em volta da miniatura */
 .img-group {
-  height: auto;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--azul-claro);
+  padding: 6px;
+  border-radius: 12px;
+  border: 1px solid #BBDEFB;
 }
 
 .img-group img {
-  width: 200px;
+  width: 165px;
+  height: 105px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
 }
 
+/* Área dos textos */
 .text-group {
-  font-size: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  overflow: hidden;
 }
 
+/* Título do site/jogo */
+.text-group h2,
+.text-group h3,
+.text-group > a:first-child {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--azul-principal);
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.items-group:hover .text-group > a:first-child {
+  color: var(--azul-escuro);
+}
+
+/* Link em formato de etiqueta/pílula */
 .text-link {
-  color: blue;
-  text-decoration: underline;
+  display: inline-block;
+  width: fit-content;
+  max-width: 100%;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--azul-escuro);
+  background-color: var(--azul-claro);
+  padding: 4px 10px;
+  border-radius: 20px;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.text-link:hover {
+  background-color: var(--amarelo-destaque);
+  color: #000000;
+}
+
+/* Responsividade interna do cartão para telas muito estreitas */
+@media (max-width: 480px) {
+  .items-group {
+    flex-direction: column;
+    text-align: center;
+    border-left: 2px solid var(--cinza-borda);
+    border-top: 8px solid var(--amarelo-destaque);
+  }
+  .text-group {
+    align-items: center;
+  }
 }

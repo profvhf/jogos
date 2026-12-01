@@ -12,6 +12,12 @@
     "link": "https://arietoy.com.br/jogos"
   },
   {
+    "print": "./prints/retro.png",
+    "nome": "Retro Games",
+    "nome_link": "profvhf.io/retro",
+    "link": "https://profvhf.github.io/retro/"
+  },
+  {
     "print": "./prints/escolagames.webp",
     "nome": "Escola Games",
     "nome_link": "www.escolagames.com.br",
@@ -28,12 +34,6 @@
     "nome": "IGames Educativos",
     "nome_link": "iguinho.com.br/jogos",
     "link": "https://iguinho.com.br/jogos.html"
-  },
-  {
-    "print": "./prints/webgamer.png",
-    "nome": "WebGamer",
-    "nome_link": "webgamer.io",
-    "link": "https://webgamer.io/"
   },
   {
     "print": "./prints/arcadely.png",
