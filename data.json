@@ -30,18 +30,6 @@
     "link": "https://iguinho.com.br/jogos.html"
   },
   {
-    "print": "./prints/phet.webp",
-    "nome": "Simulações PhET",
-    "nome_link": "phet.colorado.edu/pt_BR/kit-circuito-dc",
-    "link": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=pt_BR"
-  },
-  {
-    "print": "./prints/quickdraw.webp",
-    "nome": "Quick, Draw! (IA do Google)",
-    "nome_link": "quickdraw.withgoogle.com",
-    "link": "https://quickdraw.withgoogle.com/?locale=pt_BR"
-  },
-  {
     "print": "./prints/webgamer.png",
     "nome": "WebGamer",
     "nome_link": "webgamer.io",
@@ -52,5 +40,17 @@
     "nome": "Arcadely",
     "nome_link": "arcadely.com",
     "link": "https://arcadely.com/"
+  },
+  {
+    "print": "./prints/phet.webp",
+    "nome": "Simulações PhET",
+    "nome_link": "phet.colorado.edu/pt_BR/kit-circuito-dc",
+    "link": "https://phet.colorado.edu/sims/html/circuit-construction-kit-dc/latest/circuit-construction-kit-dc_all.html?locale=pt_BR"
+  },
+  {
+    "print": "./prints/quickdraw.webp",
+    "nome": "Quick, Draw! (IA do Google)",
+    "nome_link": "quickdraw.withgoogle.com",
+    "link": "https://quickdraw.withgoogle.com/?locale=pt_BR"
   }
 ]
