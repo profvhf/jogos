@@ -30,6 +30,12 @@
     "link": "https://codejr.org/"
   },
   {
+    "print": "./prints/scratch.png",
+    "nome": "Scratch",
+    "nome_link": "scratch.mit.edu",
+    "link": "https://scratch.mit.edu/"
+  },
+  {
     "print": "./prints/igames.webp",
     "nome": "IGames Educativos",
     "nome_link": "iguinho.com.br/jogos",
